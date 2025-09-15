@@ -45,9 +45,14 @@ def drawing_canvas():
     st.write("Draw a digit")
     canvas_result = st_canvas(
         fill_color="rgba(255, 165, 0, 0.3)",
-        stroke_width=10,
+        stroke_width=20,
         stroke_color="#FFFFFF",
         background_image=None,
+        background_color="#000000",
+        width=280,
+        height=280,
+        drawing_mode="freedraw",
+        key="canvas",
         
     )
     return canvas_result
